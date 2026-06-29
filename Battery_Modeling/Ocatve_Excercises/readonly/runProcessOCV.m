@@ -38,7 +38,7 @@ for theID = 1:length(cellIDs),
 
   fprintf('Processing data to create OCV relationship\n');
   model = processOCV(data,cellID,minV(theID),maxV(theID),0);
-  save(sprintf('%smodel-ocv.mat',cellID),'model');
+  save(sprintf('Output/%smodel-ocv.mat',cellID),'model');
   fprintf('Processing complete. Results are available in variable "model"\n');
   fprintf('and are saved in %s\n',sprintf('%smodel-ocv.mat',cellID));
 end
